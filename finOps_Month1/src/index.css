@@ -1,0 +1,23 @@
+/* Global reset for dashboard layout */
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: block;
+  background: #f1f5f9;
+}
+
+/* IMPORTANT: remove Vite template centering */
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}

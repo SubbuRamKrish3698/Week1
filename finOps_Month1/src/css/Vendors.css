@@ -1,0 +1,177 @@
+.vendors {
+  padding: 20px;
+}
+
+.vendors-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.vendors-title {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 0.3px;
+}
+
+.vendors-subtitle {
+  margin-top: 6px;
+  opacity: 0.7;
+  font-weight: 500;
+}
+
+.vendors-action {
+  border: 0;
+  background: #0b4db3;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.vendors-action:hover {
+  filter: brightness(0.95);
+}
+
+.vendors-filters {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.vendors-search {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  outline: none;
+}
+
+.vendors-select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  cursor: pointer;
+}
+
+.vendors-sort {
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  color: #0b4db3;
+}
+
+.vendors-tableWrap {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.vendors-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.vendors-table th,
+.vendors-table td {
+  padding: 12px 12px;
+  border-bottom: 1px solid #eef2f7;
+  font-size: 14px;
+}
+
+.vendors-table th {
+  text-align: left;
+  font-weight: 800;
+  opacity: 0.85;
+  background: #fafbff;
+}
+
+.vendors-row:hover {
+  background: #f6f9ff;
+}
+
+.vmenu {
+  text-align: center;
+  opacity: 0.7;
+}
+
+.vname {
+  font-weight: 800;
+}
+
+.vid {
+  font-size: 12px;
+  opacity: 0.6;
+  margin-top: 2px;
+}
+
+.vcontact {
+  font-weight: 600;
+}
+
+.vsub {
+  font-size: 12px;
+  opacity: 0.6;
+  margin-top: 2px;
+}
+
+/* Pills */
+.vpill {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  background: #eef4ff;
+  color: #0b4db3;
+}
+
+.vpill-active {
+  background: #ecfdf3;
+  color: #15803d;
+}
+
+.vpill-hold {
+  background: #fff7ed;
+  color: #a16207;
+}
+
+.vpill-low {
+  background: #ecfdf3;
+  color: #15803d;
+}
+
+.vpill-medium {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.vpill-high {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.vendors-pagination {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.vpageBtn {
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 800;
+  color: #0b4db3;
+}

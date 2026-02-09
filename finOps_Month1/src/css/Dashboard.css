@@ -1,0 +1,279 @@
+/* Reset / base */
+.app {
+  min-height: 100vh;
+  background: #f1f5f9;
+  display: flex;
+  flex-direction: column;
+}
+.body {
+  display: flex;
+  flex: 1;                 /* fill remaining height below topbar */
+  min-height: 0;   /* subtract topbar height */
+}
+.main {
+  width: calc(100vw - 240px); /* full viewport minus sidebar width */
+  display: flex;
+  flex-direction: column;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;  /* THIS prevents bottom curling */
+  align-items: stretch;
+  gap: 16px;                   /* clean spacing between sections */
+}
+
+
+
+
+
+
+
+
+.page-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0 18px;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.page-filter {
+  border: 1px solid #e2e8f0;
+  background: white;
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #334155;
+}
+
+.kpi-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(160px, 1fr));
+  gap: 18px;
+  margin: 18px 0 22px;
+}
+
+@media (max-width: 1000px) {
+  .kpi-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .kpi-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.kpi-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 18px 16px;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.06);
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+.kpi-value {
+  font-size: 40px;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+.kpi-meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #475569;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.kpi-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: #1d4ed8;
+}
+
+.kpi-label {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.exceptions-section {
+  margin-top: 8px;
+}
+
+.exceptions-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 750;
+  color: #0f172a;
+}
+
+.exceptions-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 12px;
+}
+
+@media (max-width: 1000px) {
+  .exceptions-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .exceptions-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.exception-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+}
+
+.exception-head {
+  background: #1d4ed8;
+  color: #ffffff;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.exception-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.16);
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+}
+
+.exception-title {
+  letter-spacing: 0.2px;
+}
+
+.exception-body {
+  padding: 14px;
+  color: #334155;
+  font-size: 14px;
+}
+
+.exception-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.muted {
+  color: #64748b;
+  min-width: 56px;
+  font-weight: 700;
+}
+
+.exception-btn {
+  margin-top: 12px;
+  width: 100%;
+  border: 0;
+  background: #eef2ff;
+  color: #1d4ed8;
+  font-weight: 800;
+  padding: 10px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.exception-btn:hover {
+  background: #e0ecff;
+}
+
+.quicklinks-section {
+  margin-top: 8px;
+}
+
+.quicklinks-title {
+  margin: 0 0 12px;
+  font-size: 18px;
+  font-weight: 750;
+  color: #0f172a;
+}
+
+.quicklinks-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 1000px) {
+  .quicklinks-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .quicklinks-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 800px) {
+  .quicklinks-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.quicklink-btn {
+  height: 48px;
+  border-radius: 14px;
+  border: none;
+  background: #1d4ed8;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.quicklink-btn:hover {
+  background: #1e40af;
+}
+
+.quicklink-btn:active {
+  transform: scale(0.98);
+}
+
+
+
+
+
+
+
+
+
+

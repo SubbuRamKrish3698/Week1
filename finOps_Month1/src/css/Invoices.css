@@ -1,0 +1,192 @@
+/* =========================
+   Invoices Page Wrapper
+========================= */
+
+.invoices {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* =========================
+   Page Head
+========================= */
+
+.invoices-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.invoices-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.invoices-subtitle {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.caret {
+  margin-left: 4px;
+  font-size: 12px;
+}
+
+/* Right action button */
+.invoices-action {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #1e3a8a;
+}
+
+.invoices-action:hover {
+  background: #f8fafc;
+}
+
+/* =========================
+   Filters Bar
+========================= */
+
+.invoices-filters {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  background: #f1f5f9;
+  padding: 14px 16px;
+  border-radius: 12px;
+}
+
+.invoices-search {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+.invoices-select {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  font-weight: 500;
+}
+
+.invoices-sort {
+  margin-left: auto;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* =========================
+   Table
+========================= */
+
+.invoices-tableWrap {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+  overflow: hidden;
+}
+
+.invoices-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.invoices-table thead {
+  background: #f8fafc;
+}
+
+.invoices-table th {
+  text-align: left;
+  padding: 14px 18px;
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.invoices-table td {
+  padding: 16px 18px;
+  font-size: 14px;
+  color: #0f172a;
+  border-top: 1px solid #f1f5f9;
+}
+
+.invoices-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* =========================
+   Status Pills
+========================= */
+
+.pill {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Pending */
+.pill-pending {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+/* Overdue */
+.pill-overdue {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* Approved */
+.pill-approved {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* Menu dots */
+.menu {
+  text-align: right;
+  cursor: pointer;
+  font-size: 18px;
+  color: #64748b;
+}
+
+/* =========================
+   Pagination
+========================= */
+
+.invoices-pagination {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.pageBtn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.pageBtn:hover {
+  background: #f1f5f9;
+}

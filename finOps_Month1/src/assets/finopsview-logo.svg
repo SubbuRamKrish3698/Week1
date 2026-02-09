@@ -1,0 +1,12 @@
+<svg width="160" height="32" viewBox="0 0 160 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Mark -->
+  <rect x="2" y="4" width="24" height="24" rx="8" fill="#1D4ED8"/>
+  <path d="M14 9 L20.5 11.5 L14 23 L7.5 11.5 Z" fill="white" opacity="0.95"/>
+  <path d="M14 10.5 L18.4 12.2 L14 21.6 L9.6 12.2 Z" fill="#E0ECFF" opacity="0.9"/>
+
+  <!-- Wordmark -->
+  <text x="34" y="21" font-family="Inter, Segoe UI, Arial" font-size="16" font-weight="800" fill="#0F172A">
+    FinOps
+    <tspan font-weight="700" fill="#1D4ED8">View</tspan>
+  </text>
+</svg>

@@ -1,0 +1,180 @@
+.invoiceDetails {
+  padding: 20px;
+}
+
+.invoiceDetails-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.invBack {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-weight: 600;
+  color: #0b4db3;
+}
+
+.invoiceDetails-titleWrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  justify-content: center;
+}
+
+.invoiceDetails-title {
+  margin: 0;
+  font-size: 28px;
+}
+
+.invoiceDetails-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.invoiceDetails-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.infoCard {
+  background: #fff;
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08);
+}
+
+.infoLabel {
+  font-size: 12px;
+  opacity: 0.65;
+}
+
+.infoValue {
+  margin-top: 6px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.invoiceDetails-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 14px;
+}
+
+.panel {
+  background: #fff;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08);
+  margin-bottom: 14px;
+}
+
+.panel-title {
+  font-weight: 800;
+  margin-bottom: 12px;
+  opacity: 0.9;
+}
+
+.kv {
+  display: grid;
+  gap: 10px;
+}
+
+.kv-row {
+  display: flex;
+  justify-content: space-between;
+  opacity: 0.9;
+}
+
+.lineItems {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.lineItems th,
+.lineItems td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #edf0f6;
+  font-size: 14px;
+}
+
+.totals {
+  margin-top: 12px;
+  display: grid;
+  gap: 8px;
+}
+
+.totals-row {
+  display: flex;
+  justify-content: space-between;
+  opacity: 0.9;
+}
+
+.totals-row.grand {
+  padding-top: 10px;
+  border-top: 1px solid #edf0f6;
+  font-size: 15px;
+}
+
+.chipRow {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.chip {
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #eef4ff;
+  color: #0b4db3;
+  font-weight: 700;
+}
+
+.chip.warn {
+  background: #fff4e5;
+  color: #a15c00;
+}
+
+.chip.neutral {
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.panel-note {
+  margin: 0;
+  opacity: 0.85;
+}
+
+.timeline {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.timeline li {
+  padding-left: 10px;
+  border-left: 3px solid #e5e7eb;
+  opacity: 0.7;
+}
+
+.timeline li.done {
+  border-left-color: #22c55e;
+  opacity: 1;
+  font-weight: 700;
+}
+
+.timeline li.active {
+  border-left-color: #0b4db3;
+  opacity: 1;
+  font-weight: 800;
+}

@@ -1,0 +1,91 @@
+.reports {
+  padding: 20px;
+}
+
+.reports-title {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.reports-subtitle {
+  opacity: 0.7;
+  margin-bottom: 20px;
+}
+
+.reports-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.kpi {
+  background: #fff;
+  padding: 16px;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.kpi-value {
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.kpi-label {
+  margin-top: 6px;
+  opacity: 0.6;
+}
+
+.reports-section {
+  margin-bottom: 28px;
+}
+
+.reports-cards {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.report-card {
+  flex: 1;
+  background: #fff;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.report-card.danger {
+  border-left: 6px solid #dc2626;
+}
+
+.report-label {
+  opacity: 0.6;
+  margin-bottom: 6px;
+}
+
+.report-value {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.reports-table th,
+.reports-table td {
+  padding: 14px;
+  border-bottom: 1px solid #eef2f7;
+}
+
+.reports-table th {
+  text-align: left;
+  font-weight: 800;
+  background: #fafbff;
+}

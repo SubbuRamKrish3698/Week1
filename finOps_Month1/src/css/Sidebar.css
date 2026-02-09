@@ -1,0 +1,84 @@
+.sidebar {
+  width: 240px;
+  min-height: 100vh;
+  padding: 18px 14px;
+  background: linear-gradient(180deg, #0b4db3, #0a2f7a);
+  color: #fff;
+  box-sizing: border-box;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px 18px 10px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.brand-mark {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.16);
+}
+
+.brand-text {
+  font-size: 16px;
+  opacity: 0.95;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.sidebar-item {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: rgba(255,255,255,0.85);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: left;
+  font-size: 15px;
+}
+
+.sidebar-item:hover {
+  background: rgba(255,255,255,0.10);
+  color: #fff;
+}
+
+.sidebar-item.active {
+  background: rgba(255,255,255,0.18);
+  color: #fff;
+  position: relative;
+}
+
+.sidebar-item.active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  bottom: 10px;
+  width: 4px;
+  border-radius: 4px;
+  background: rgba(255,255,255,0.9);
+}
+
+.sidebar-icon {
+  width: 22px;
+  opacity: 0.9;
+}
+
+.sidebar-label {
+  flex: 1;
+}
